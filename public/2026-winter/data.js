@@ -16,7 +16,7 @@
    tagline   一句話介紹，15 到 25 個字
    genre     類型，例如 '2D 橫向動作'
    story     故事簡介，要換行就用 \n
-   gameplay  核心玩法，一點一句：['...', '...']
+   gameplay  核心玩法，一點一句：['...', '...']。角色建模的作品會顯示成「製作流程」
    players   人數和設備。有填 controls 時不會顯示
    shots     遊戲畫面，最多 4 張：['images/works/...', ...]
    authors   [{ name, role }]，role 可以不填
@@ -135,6 +135,22 @@ window.SHOWCASE = {
       authors: [{ name: 'BrianGodd', role: '美術設計、視覺回饋、AI 系統' }, { name: 'Jimmy', role: '角色機制、武器機制' }],
       controls: [['WASD', '移動'], ['滑鼠', '轉動視角'], ['Space', '跳躍；貼牆再按可踢牆跳'], ['Ctrl', '蹲下；跑動中為滑鏟'], ['V', '踢擊'], ['左鍵', '攻擊'], ['長按右鍵', '蓄力；狙擊槍為開鏡'], ['F', '撿取能量方塊、取得武器'], ['長按 Q', '將武器轉換為能量'], ['E', '丟出武器，觸發離場技能'], ['Esc', '暫停、操作說明與設定']],
       shots: ['images/works/entra-1.webp', 'images/works/entra-2.webp'],
+      itch: 'https://briangodd.itch.io/entra',
+      trailer: 'https://drive.google.com/file/d/1E_Q4sjo2QourAUYqHaDcbQhNDK8vHe11/view',
+    },
+    {
+      id: 'character-outfit',
+      name: '角色服裝製作',
+      image: 'images/works/character-outfit.webp',
+      poster: 'images/posters/character-outfit.webp',
+      focus: '26% 40%',
+      course: 'character',
+      genre: '3D 角色服裝',
+      tagline: '一套衣服，三個部件',
+      story: '外層是高領短外套和無袖洋裝，裡面再穿一件百褶裙。洋裝前面開兩道衩，走動時會露出底下的褶子。\n\n洋裝的顏色從胸口的淺藍往裙襬加深，到了裙襬底色漸漸變透明，只留下花紋，看起來像蕾絲。',
+      gameplay: ['打版模擬（Marvelous Designer）：先畫平面版片，縫合後穿到身體上，模擬布料垂墜', '雕刻整理（ZBrush）：外套和洋裝分成不同群組整理，百褶裙單獨做成一件，重新布線時保留折邊', '拓樸（Blender）：整理成四邊面，布線順著領口、開口和褶子走', '材質（Substance 3D Painter）：一個小圖案平鋪成整件花紋，用黑白遮罩決定花紋的位置'],
+      authors: [{ name: '洪敏祐' }],
+      shots: ['images/works/character-outfit-1.webp', 'images/works/character-outfit-2.webp'],
     },
   ],
 };
