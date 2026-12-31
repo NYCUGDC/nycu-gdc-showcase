@@ -24,6 +24,7 @@
    trailer   預告片網址。YouTube 會在視窗裡播，Google Drive 等其他網址會開新分頁
    demo      另一支影片的網址，按鈕會寫「看 Demo」
    itch      itch.io 網址
+   slides    介紹簡報的網址，按鈕會寫「看簡報」，開新分頁
    flower    這件作品的花色，例如 '#ffd24a'。沒填就照順序用內建的六種顏色
    views     瀏覽次數。有真的數字才填，沒填就不顯示
    ───────────────────────────────────────────────────────────── */
@@ -65,6 +66,8 @@ window.SHOWCASE = {
       story: '世界早已淪陷。一種名為「飢餓病毒」的神秘病毒感染席捲全球，感染者必須定期進食，才能抑制病毒、勉強維持理智。一旦餓得太久，他們便會成為真正的殭屍。\n\n而你，是末日中最後一家餐廳的員工！正常的廚房器具早已被搶購一空，你只能拿著各種奇葩工具，努力維持餐廳營運。\n\n當客人餓到失去理智，你只有兩個選擇：戰，或是逃！逃跑不用付出工具的代價，但殭屍可沒有放棄追殺你的打算；反擊雖然能解決殭屍，卻會讓你永遠失去手中的工具。',
       gameplay: ['使用超長筷子、馬桶塞、大聲公、鉤索、扇子、空氣槍等等的非傳統道具，搬運、加工與組合食材', '在感染者成為殭屍之前送出訂單', '扇子可以吹風，空氣槍可以把食物彈起來，鉤索勾到食材會把食材吸到面前', '魔杖按左鍵可以把進入瘋狂模式的殭屍舉起來丟走，按右鍵可以回溯食物的時間', '還沒變殭屍的客人被工具或是錯的食物打到，會直接變殭屍', '變殭屍後被食材或工具打到會死掉，但工具會壞掉，食材會消失'],
       authors: [{ name: '鄭淳憶', role: '程式' }, { name: '李岱穎', role: '美術' }, { name: '馬帝兒', role: '程式' }, { name: '林承楷', role: '程式' }],
+      itch: 'https://chevel77.itch.io/starve-to-death',
+      trailer: 'https://drive.google.com/file/d/1Uy508oBCJw3DxWTxaVneXXcaTD4ZhWl9/view',
     },
     {
       id: 'frog-rush',
@@ -78,6 +81,8 @@ window.SHOWCASE = {
       gameplay: ['跑酷：尋找回家的路', '鉤索：活用自身優勢', '打怪：掃清阻礙'],
       authors: [{ name: 'greedjesse', role: '程式、關卡音效' }, { name: '我好棒', role: '音效、Material' }, { name: 'JohnYun', role: '關卡' }],
       shots: ['images/works/frog-rush-1.webp', 'images/works/frog-rush-2.webp', 'images/works/frog-rush-3.webp', 'images/works/frog-rush-4.webp'],
+      itch: 'https://jesse9797.itch.io/frog-rush',
+      slides: 'https://docs.google.com/presentation/d/16bzUYJ6QxUxZZcPxcJPvkL9J0fU-N8YF2IoFPgLdpgc/edit',
     },
     {
       id: 'origin',
@@ -90,6 +95,8 @@ window.SHOWCASE = {
       story: '在斷電漆黑的地下設施中，你從沉睡了三百一十七年的冷凍艙醒來。\n\n記憶一片空白，周圍只剩荒廢的儀器、滲入裂縫的發光植物，以及一塊指針停在午夜前的舊懷錶。為了重啟設施並弄清發生過什麼事，你循著研究人員留下的零散筆記，一步步拼湊文明覆滅前最後的「覆寫協議」。\n\n然而，隨著過去的紀錄一一重現，越來越多無法解釋的異常開始浮上檯面。',
       gameplay: ['設施探索與動手組裝：在斷電的地下實驗室摸黑探索，蒐集散落零件與變異生態素材，利用工作桌組裝設備、逐步喚醒各區電力', '線索推理與時間觀測：透過殘留日記推算出關鍵的系統登錄日期，轉動懷錶觀測不同時間點的過去樣貌', '時間晶片與物件覆寫：在有限的「時間晶片」配額下，選擇將過去的完好裝置或關鍵零件「覆寫」至現在'],
       authors: [{ name: '劉定綸', role: '核心玩法設計' }, { name: '歐科利', role: '建模' }, { name: '楊鈞傑', role: '特效、BGM' }],
+      itch: 'https://okk1226.itch.io/rewrite-protocal',
+      trailer: 'https://drive.google.com/file/d/1T9nKlL_6_Hv_hq9imZsxlC3Fgh0DuYSw/view',
     },
     {
       id: 'uia',
@@ -103,6 +110,7 @@ window.SHOWCASE = {
       gameplay: ['海關 ×1（VR）：審問旅客、搜查行李，蓋章決定放行或扣留', '後台 ×2（PC，一好一壞）：看 X 光、給海關提示；壞後台是內鬼，要幫通緝犯過關', '旅客 ×1～3（PC）：好旅客要順利出境；通緝犯要冒充別人的身分矇混過關', '好旅客也可能帶「對自己職業合法」的危險品，每個人都得靠嘴解釋', '流程：準備 90 秒、託運 30 秒、審問每人 180 秒，最後結算', '用遊戲內時鐘倒數，沒來得及託運行李就直接算輸'],
       players: '標準 5 人，最少 4 人（VR＋PC）',
       authors: [{ name: '賴育晟', role: '程式開發，玩法發想' }, { name: '胡凱鈞', role: '3D 建模，美術設計，玩法發想' }, { name: '林念慈', role: '文本與世界觀角色設定，玩法發想' }],
+      trailer: 'https://www.youtube.com/watch?v=RhlvwtiHLB4',
     },
     {
       id: 'astral-light-ii',
