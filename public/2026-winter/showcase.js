@@ -88,7 +88,7 @@ sheet.onclick = e => { if (e.target === sheet) poster.close(); };
 const posterLink = x => { const a = link(x.poster, '看海報'); a.addEventListener('click', e => { if (e.ctrlKey || e.metaKey || e.shiftKey) return; e.preventDefault(); showPoster(x); }); return a; };
 const link = (href, text, cls) => el('a', { href, target: '_blank', rel: 'noopener', className: cls || '' }, text), safe = u => { try { return /^https?:$/.test(new URL(u, location.href).protocol) ? u : null; } catch { return null; } };
 function fill(i) {
-  const x = items[i], itch = safe(x.itch), tr = safe(x.trailer), demo = safe(x.demo), shots = x.shots || [], au = x.authors?.filter(a => a.name) || [], ct = x.controls || [], gp = x.gameplay || [];
+  const x = items[i], itch = safe(x.itch), tr = safe(x.trailer), demo = safe(x.demo), slides = safe(x.slides), shots = x.shots || [], au = x.authors?.filter(a => a.name) || [], ct = x.controls || [], gp = x.gameplay || [];
   const img = el('img', { src: x.image || x.motif, alt: x.image ? (x.alt || x.name + '的作品圖') : '' }), pic = el('figure', { className: 'sc-pic' + (x.cutout ? ' cut' : '') }, img);
   if (x.cutout) pic.style.background = x.backdrop;
   const list = (h, li) => el('div', {}, ...(li.length ? [el('h3', {}, h), el('ul', { className: 'sc-list' }, ...li)] : []));
@@ -99,7 +99,7 @@ function fill(i) {
       el('div', { className: 'sc-info', tabIndex: -1 }, el('p', { className: 'sc-group' }, x.group || '', x.genre ? x.group ? el('span', {}, x.genre) : x.genre : null), el('h2', { id: 'sc-win-name' }, x.name), x.tagline ? el('p', { className: 'sc-tag' }, x.tagline) : null, shots.length ? gallery(x, shots, img, pic) : null,
         x.story ? el('h3', {}, x.course === 'character' ? '介紹' : '故事') : null, x.story ? el('p', { className: 'sc-story' }, x.story) : null, gp.length ? el('h3', {}, x.course === 'character' ? '製作流程' : '核心玩法') : null, gp.length ? el('ul', { className: 'sc-play' }, ...gp.map(g => el('li', {}, g))) : null,
         el('div', { className: 'sc-more' }, list('作者', au.map(a => el('li', {}, el('b', {}, a.name), a.role ? el('span', {}, a.role) : null))), ct.length ? list('操作方式', ct.map(([k, d]) => el('li', {}, el('kbd', {}, k), el('span', {}, d)))) : list('人數', x.players ? [el('li', {}, x.players)] : []))),
-      el('p', { className: 'sc-go' }, itch ? link(itch, '到 itch.io 玩', 'main') : null, tr ? trailer(tr, '看預告片', pic) : null, demo ? trailer(demo, '看 Demo', pic) : null, safe(x.poster) ? posterLink(x) : null)));
+      el('p', { className: 'sc-go' }, itch ? link(itch, '到 itch.io 玩', 'main') : null, tr ? trailer(tr, '看預告片', pic) : null, demo ? trailer(demo, '看 Demo', pic) : null, slides ? link(slides, '看簡報') : null, safe(x.poster) ? posterLink(x) : null)));
   showViews();
   const n = items.length; $('sc-win-group').textContent = `第 ${i + 1} 件，共 ${n} 件`; const p = items[(i + n - 1) % n], q = items[(i + 1) % n];
   $('sc-prev').textContent = '上一件：' + p.name; $('sc-next').textContent = '下一件：' + q.name; document.querySelector('.sc-turn').hidden = n < 2;
